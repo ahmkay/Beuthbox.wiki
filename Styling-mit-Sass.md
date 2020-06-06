@@ -6,7 +6,8 @@ Das Modul sollte sich bei `npm install` mitinstallieren. Falls das nicht der Fal
 Mit diesem Modul werden die Sass-Datein automatisch beim Speichern kompiliert und importiert. Damit die Datein erkannt werden, muss mindestens eine Datei in eine React-Komponente Importiert werden (in diesem Fall in App.js).
 
 ## Konventionen
-**Dateinamen** Dateinamen werden klein und im Kebab Case geschrieben (Bsp: `_video-thumbail.sass`)  
+**Dateinamen**  
+Dateinamen werden klein und im Kebab Case geschrieben (Bsp: `_video-thumbail.sass`)  
 ****
 
 ## Ordnerstruktur
