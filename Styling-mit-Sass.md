@@ -19,19 +19,19 @@ Es gibt nur eine Main-Datei. Alle anderen Dateien sind Partials und werden in di
 Die Partials befinden sich immer im selben Ordner, wie die dazugehörige Komponente.
 
 ### Beispielvisualisierung
-`├── App  `
-`│  └── src  `
-`|    ├── README.md  `
-`│    ├── components  `
-`│    │  ├── App.js  `
-`│    │  ├── styles.sass // importiert alle Import-Files  `
-`│    │  ├── _colors.sass // enthält Variablen für alle benutzen Farben  `
-`│    │  ├── _fonts.sass // enthält Variablen für alle benutzen Schriften  `
-`│    │  ├── reusables  `
-`│    │  │  ├── _reusables.sass // Import-File: importiert alle sass-Files aus diesem Ordner  `
-`│    │  │  ├── _button.sass  `
-`│    │  │  ├── _navbar.sass  `
-`│    │  │  ├── _footer.sass  `
-`│    │  │  ├── Button.js  `
-`│    │  │  ├── Navbar.js  `
-`│    │  │  └── Footer.js  `
+```├── App  
+│  └── src  
+|    ├── README.md  
+│    ├── components  
+│    │  ├── App.js  
+│    │  ├── styles.sass // importiert alle Import-Files  
+│    │  ├── _colors.sass // enthält Variablen für alle benutzen Farben  
+│    │  ├── _fonts.sass // enthält Variablen für alle benutzen Schriften  
+│    │  ├── reusables  
+│    │  │  ├── _reusables.sass // Import-File: importiert alle sass-Files aus diesem Ordner  
+│    │  │  ├── _button.sass  
+│    │  │  ├── _navbar.sass  
+│    │  │  ├── _footer.sass  
+│    │  │  ├── Button.js   
+│    │  │  ├── Navbar.js 
+│    │  │  └── Footer.js  ```
