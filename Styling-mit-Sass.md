@@ -8,7 +8,11 @@ Mit diesem Modul werden die Sass-Datein automatisch beim Speichern kompiliert un
 ## Konventionen
 **Dateinamen**  
 Dateinamen werden klein und im Kebab Case geschrieben (Bsp: `_video-thumbail.sass`)  
-****
+
+### Styling mit BEM  
+In diesem Projekt benutzen wir die Konventionen von _BEM_ (Block Element Modifier) zum Benennen der Klassen und der Strukturierung des CSS. Dabei gehen wir allerdings nicht ausschließlich nach BEM vor.
+Die Regeln zur Benennung der Klassen und die die grundlegende Beschreibung des allgemeinen Konzepts sind hier zu finden: [BEM](http://getbem.com/introduction/)  
+Eine Anleitung mit mehr spezifischen Beispielen kann [hier](https://css-tricks.com/bem-101/) gefunden werden.
 
 ## Ordnerstruktur
 Es gibt nur eine Main-Datei. Alle anderen Dateien sind Partials und werden in die Main-Datei importiert. Dabei gibt es pro Ordner eine Datei, die alle anderen Partials aus dem selben Ordner importiert. Diese Datei wird wiederum von der Import-Datei aus dem darüber liegenden Ordner importiert. Es gibt keine Datei die Importe und Style-Anweisungen gleichzeitig enthält!  
