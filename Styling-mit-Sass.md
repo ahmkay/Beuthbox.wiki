@@ -34,4 +34,5 @@ Die Partials befinden sich immer im selben Ordner, wie die dazugehörige Kompone
 │    │  │  ├── _footer.sass  
 │    │  │  ├── Button.js   
 │    │  │  ├── Navbar.js 
-│    │  │  └── Footer.js  ```
+│    │  │  └── Footer.js
+```
