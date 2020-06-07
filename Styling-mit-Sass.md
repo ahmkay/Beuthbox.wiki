@@ -17,3 +17,21 @@ Eine Anleitung mit mehr spezifischen Beispielen kann [hier](https://css-tricks.c
 ## Ordnerstruktur
 Es gibt nur eine Main-Datei. Alle anderen Dateien sind Partials und werden in die Main-Datei importiert. Dabei gibt es pro Ordner eine Datei, die alle anderen Partials aus dem selben Ordner importiert. Diese Datei wird wiederum von der Import-Datei aus dem darüber liegenden Ordner importiert. Es gibt keine Datei die Importe und Style-Anweisungen gleichzeitig enthält!  
 Die Partials befinden sich immer im selben Ordner, wie die dazugehörige Komponente.
+
+### Beispielvisualisierung
+├── App
+│  └── src
+|    ├── README.md
+│    ├── components
+│    │  ├── App.js
+│    │  ├── styles.sass // importiert alle Import-Files
+│    │  ├── _colors.sass // enthält Variablen für alle benutzen Farben
+│    │  ├── _fonts.sass // enthält Variablen für alle benutzen Schriften
+│    │  ├── reusables
+│    │  │  ├── _reusables.sass // Import-File: importiert alle sass-Files aus diesem Ordner
+│    │  │  ├── _button.sass
+│    │  │  ├── _navbar.sass
+│    │  │  ├── _footer.sass
+│    │  │  ├── Button.js
+│    │  │  ├── Navbar.js
+│    │  │  └── Footer.js
